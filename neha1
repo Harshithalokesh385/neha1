@@ -1,0 +1,8 @@
+$mkdir your_project_directory
+$cd your_project_directory
+git init
+touch my_file.txt
+git add my_file.txt
+git add
+git commit -m "your commit message here"
+git commit -m "Add a new file called my_file.txt"
